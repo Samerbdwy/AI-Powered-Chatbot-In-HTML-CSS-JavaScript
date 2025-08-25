@@ -11,9 +11,6 @@ An **interactive AI chatbot** built with **HTML, CSS, and JavaScript**, powered 
 - Responsive design with smooth animations
 - Popup toggling
 
-## Demo
-Check out the live demo: [Add your demo link here]
-
 ## Installation / Usage
 1. Clone or download this repository.
 2. Open `script.js` and add your Gemini API key:
