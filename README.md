@@ -15,6 +15,9 @@ An **interactive AI chatbot** built with **HTML, CSS, and JavaScript**, powered 
 1. Clone or download this repository.
 2. Open `script.js` and add your Gemini API key:
 
+## Project Demo
+https://www.linkedin.com/posts/samer-badawy-04a709346_i-have-developed-and-deployed-a-production-ready-activity-7371962703894118400-wLTJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFaaMPoBglH9gh9AqHqnsOydFwUSDsoHnOc
+
 ```javascript
 const API_KEY = "YOUR GEMINI API KEY"; // ADD YOUR GEMINI API_KEY HERE (DON'T SHARE IT WITH ANYONE)
 
